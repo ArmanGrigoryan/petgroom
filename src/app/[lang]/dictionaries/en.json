@@ -1,0 +1,258 @@
+{
+  "skip": "Skip to content",
+  "nav": {
+    "language": "Language",
+    "admin": "Staff login",
+    "services": "Services",
+    "book": "Book now",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacy notice (placeholder)",
+    "demo": "Borstel & Bad is a portfolio demo. The salon, prices and dogs are fictional."
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "home": "Back to home"
+  },
+  "login": {
+    "title": "Staff login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "invalid": "Wrong email or password.",
+    "demoHint": "Demo accounts: owner@petgroom.demo or staff@petgroom.demo, password demo1234"
+  },
+  "contact": {
+    "title": "Contact us",
+    "name": "Your name",
+    "email": "Email",
+    "topic": "Topic",
+    "body": "Your message",
+    "bodyHint": "At least 10 characters.",
+    "hp": "Leave this field empty",
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "privacy": "We keep your name, email and message only to answer you.",
+    "thanksTitle": "Thank you!",
+    "thanks": "Your message is in. We reply within two working days.",
+    "lead": "Questions about your dog's coat or a special case? Write to us and we answer within a day."
+  },
+  "conterr": {
+    "INVALID": "Please check the form: a name, a valid email, a topic and a message of at least 10 characters.",
+    "SPAM": "Your message looks like spam and was not sent.",
+    "TOO_MANY": "Too many messages from this email today.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "messages": "Messages",
+      "activity": "Activity",
+      "signOut": "Sign out",
+      "bookings": "Bookings",
+      "team": "Team and stations",
+      "services": "Services"
+    },
+    "forbidden": "You do not have access to this page.",
+    "done": "Saved.",
+    "save": "Save",
+    "create": "Create",
+    "delete": "Delete",
+    "edit": "Edit",
+    "open": "Open",
+    "empty": "Nothing here yet.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Mark handled",
+      "reopen": "Reopen"
+    },
+    "activity": {
+      "title": "Activity history"
+    },
+    "errors": {
+      "INVALID": "Please check the input.",
+      "NOT_FOUND": "That item does not exist.",
+      "DUPLICATE": "That already exists.",
+      "SPAM": "Rejected as spam.",
+      "TOO_MANY": "Too many requests.",
+      "BAD_STATE": "That is not possible in the current state.",
+      "FORBIDDEN": "You are not allowed to do that.",
+      "TOO_EARLY": "A booking can only be marked completed or no-show after it has started.",
+      "HAS_BOOKINGS": "That would clash with confirmed bookings. Move or cancel them first."
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "today": "Dogs today",
+      "upcoming": "Upcoming bookings",
+      "xl": "Extra-large dogs today (max 3)",
+      "month": "Takings this month"
+    },
+    "bk": {
+      "title": "Bookings",
+      "day": "Day",
+      "show": "Show",
+      "none": "No bookings that day.",
+      "complete": "Completed",
+      "noShow": "No-show",
+      "cancel": "Cancel",
+      "on": "with {groomer} at {station}"
+    },
+    "tm": {
+      "title": "Team and stations",
+      "groomers": "Groomers",
+      "stations": "Stations",
+      "addGroomer": "Add a groomer",
+      "addStation": "Add a station",
+      "name": "Name",
+      "large": "Handles extra-large dogs",
+      "big": "Big tub (for extra-large dogs)",
+      "toggleLarge": "Toggle large-dog skill",
+      "toggleBig": "Toggle big tub",
+      "hide": "Hide",
+      "show": "Show",
+      "hours": "Working days",
+      "hint": "Use 24-hour times like 09:00. Leave the start empty for a day off. The break is optional.",
+      "start": "From",
+      "end": "To",
+      "breakFrom": "Break from",
+      "breakTo": "Break to",
+      "timeOff": "Time off",
+      "from": "From (date and time)",
+      "to": "To (date and time)",
+      "reason": "Reason (optional)",
+      "addOff": "Add time off",
+      "remove": "Remove"
+    },
+    "sv": {
+      "title": "Services",
+      "nameEn": "Name (English)",
+      "nameNl": "Name (Dutch)",
+      "nameFr": "Name (French)",
+      "minutes": "Minutes for a small short-coated dog (steps of 15)",
+      "price": "Price for a small dog in euro",
+      "scales": "Time and price grow with size and coat",
+      "new": "Add a service",
+      "hide": "Hide",
+      "show": "Show"
+    }
+  },
+  "meta": {
+    "homeTitle": "Borstel & Bad – dog grooming in Ghent, book online",
+    "homeDesc": "Demo dog grooming salon: baths, full grooms, nail trims and more. Time and price follow your dog's size and coat; pick a time and book online.",
+    "servicesTitle": "Services and prices – Borstel & Bad",
+    "servicesDesc": "Grooming services with time and price per dog size.",
+    "bookTitle": "Book a groom – Borstel & Bad",
+    "bookDesc": "Tell us about your dog, choose services and a day, then pick a free time."
+  },
+  "demoBanner": "Demo website – fictional salon. Bookings are free in this demo and no email is sent.",
+  "privacy": {
+    "title": "Privacy notice (placeholder)",
+    "p1": "This is a demo website. Replace this text with your real privacy notice before going live.",
+    "p2": "A booking stores your name, email, optional phone number and your dog's name, size and coat so we can prepare the groom and you can cancel through your private link. No cookies are used for tracking and no payment details are collected.",
+    "p3": "You confirm that your dog is vaccinated; please bring the vaccination booklet."
+  },
+  "size": {
+    "S": "Small (under 10 kg)",
+    "M": "Medium (10–25 kg)",
+    "L": "Large (25–40 kg)",
+    "XL": "Extra large (over 40 kg)"
+  },
+  "coat": {
+    "SHORT": "Short coat",
+    "LONG": "Long coat",
+    "DOUBLE": "Double coat (thick undercoat)"
+  },
+  "home": {
+    "kicker": "Ghent · gentle grooming",
+    "title": "Clean dog, happy dog.",
+    "lead": "Time and price follow your dog's size and coat, so you see the real total before booking. Big dogs get the big tub and a groomer who loves them.",
+    "cta": "Book a groom",
+    "servicesTitle": "What we do",
+    "rulesTitle": "Good to know",
+    "rules": "Every dog needs a groomer and a station together, and we clean up for 15 minutes after each dog. Nervous dogs get 30 extra minutes. We groom at most three extra-large dogs a day. Please bring the vaccination booklet."
+  },
+  "sv": {
+    "title": "Services and prices",
+    "lead": "Prices are for a short-coated dog; coat and size change the time, size changes the price.",
+    "size": "Size",
+    "time": "Time",
+    "price": "Price",
+    "fixed": "Same for every dog",
+    "book": "Book"
+  },
+  "fmt": {
+    "min": "{n} min",
+    "h": "{h} h {m} min",
+    "hOnly": "{h} h"
+  },
+  "bk": {
+    "title": "Book a groom",
+    "lead": "Book at least two hours ahead and up to 45 days ahead. Cancel free up to 24 hours before.",
+    "services": "Services (max 3)",
+    "size": "Size of your dog",
+    "coat": "Coat",
+    "nervous": "My dog is nervous (30 extra minutes)",
+    "day": "Day",
+    "show": "Show free times",
+    "total": "Total: {time} · {price}",
+    "times": "Free times on {day}",
+    "noSlots": "No free times that day for this dog. Try another day.",
+    "xlFull": "We groom at most three extra-large dogs a day, and that day is full.",
+    "pickOne": "Pick one to three services.",
+    "details": "About you and your dog",
+    "petName": "Your dog's name",
+    "vaccinated": "My dog is vaccinated and I will bring the vaccination booklet",
+    "name": "Your name",
+    "email": "Email (for your private link)",
+    "phone": "Phone (optional)",
+    "hp": "Leave this field empty",
+    "submit": "Confirm booking",
+    "submitting": "Booking…"
+  },
+  "bkerr": {
+    "INVALID": "Please check the dog's details, your name, email and phone.",
+    "SPAM": "This looks like spam, so it was not sent.",
+    "VACCINATION": "We can only groom vaccinated dogs. Please confirm the vaccination.",
+    "SLOT_TAKEN": "Sorry, that time was just taken. Pick another one.",
+    "XL_FULL": "That day is full for extra-large dogs. Try another day.",
+    "CLOSED": "We are closed that day.",
+    "OUT_OF_WINDOW": "You can book from today up to 45 days ahead.",
+    "TOO_MANY": "You already have three upcoming bookings.",
+    "NOT_FOUND": "One of those services is not available.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "bm": {
+    "title": "Your booking",
+    "newNote": "Booked! Keep this page: the link is private and it is how you cancel.",
+    "status": {
+      "CONFIRMED": "Confirmed",
+      "COMPLETED": "Completed",
+      "CANCELLED": "Cancelled",
+      "NO_SHOW": "No-show"
+    },
+    "when": "When",
+    "dog": "Dog",
+    "groomer": "Groomer",
+    "services": "Services",
+    "duration": "Takes about",
+    "total": "Total",
+    "cancel": "Cancel this booking",
+    "cancelled": "Booking cancelled.",
+    "late": "Online cancelling closes 24 hours before. Please call the salon.",
+    "err": {
+      "LATE": "Too late to cancel online. Please call the salon.",
+      "BAD_STATE": "This booking can no longer be cancelled.",
+      "NOT_FOUND": "This link is not valid."
+    }
+  },
+  "day": {
+    "1": "Monday",
+    "2": "Tuesday",
+    "3": "Wednesday",
+    "4": "Thursday",
+    "5": "Friday",
+    "6": "Saturday",
+    "7": "Sunday"
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "skip": "Naar de inhoud",
+  "nav": {
+    "language": "Taal",
+    "admin": "Personeel",
+    "services": "Diensten",
+    "book": "Nu boeken",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacyverklaring (plaatshouder)",
+    "demo": "Borstel & Bad is een portfolio-demo. De salon, prijzen en honden zijn fictief."
+  },
+  "errors": {
+    "notFound": "Pagina niet gevonden",
+    "home": "Terug naar home"
+  },
+  "login": {
+    "title": "Personeel inloggen",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Aanmelden",
+    "invalid": "Verkeerd e-mailadres of wachtwoord.",
+    "demoHint": "Demo-accounts: owner@petgroom.demo of staff@petgroom.demo, wachtwoord demo1234"
+  },
+  "contact": {
+    "title": "Neem contact op",
+    "name": "Je naam",
+    "email": "E-mail",
+    "topic": "Onderwerp",
+    "body": "Je bericht",
+    "bodyHint": "Minstens 10 tekens.",
+    "hp": "Laat dit veld leeg",
+    "submit": "Bericht versturen",
+    "submitting": "Bezig met verzenden…",
+    "privacy": "We bewaren je naam, e-mail en bericht enkel om je te antwoorden.",
+    "thanksTitle": "Bedankt!",
+    "thanks": "Je bericht is binnen. We antwoorden binnen twee werkdagen.",
+    "lead": "Vragen over de vacht van je hond of een speciaal geval? Schrijf ons en we antwoorden binnen een dag."
+  },
+  "conterr": {
+    "INVALID": "Controleer het formulier: een naam, een geldig e-mailadres, een onderwerp en een bericht van minstens 10 tekens.",
+    "SPAM": "Je bericht lijkt spam en werd niet verstuurd.",
+    "TOO_MANY": "Te veel berichten van dit e-mailadres vandaag.",
+    "generic": "Er ging iets mis. Probeer het opnieuw."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Overzicht",
+      "messages": "Berichten",
+      "activity": "Activiteit",
+      "signOut": "Afmelden",
+      "bookings": "Boekingen",
+      "team": "Team en werkplekken",
+      "services": "Diensten"
+    },
+    "forbidden": "Je hebt geen toegang tot deze pagina.",
+    "done": "Opgeslagen.",
+    "save": "Opslaan",
+    "create": "Maken",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "open": "Openen",
+    "empty": "Hier staat nog niets.",
+    "ms": {
+      "title": "Berichten",
+      "markHandled": "Markeer afgehandeld",
+      "reopen": "Heropenen"
+    },
+    "activity": {
+      "title": "Activiteitengeschiedenis"
+    },
+    "errors": {
+      "INVALID": "Controleer de invoer.",
+      "NOT_FOUND": "Dat item bestaat niet.",
+      "DUPLICATE": "Dat bestaat al.",
+      "SPAM": "Afgewezen als spam.",
+      "TOO_MANY": "Te veel aanvragen.",
+      "BAD_STATE": "Dat is niet mogelijk in de huidige toestand.",
+      "FORBIDDEN": "Dat mag je niet doen.",
+      "TOO_EARLY": "Een boeking kan pas afgewerkt of niet-verschenen zijn nadat ze begonnen is.",
+      "HAS_BOOKINGS": "Dat botst met bevestigde boekingen. Verplaats of annuleer die eerst."
+    },
+    "dashboard": {
+      "title": "Overzicht",
+      "today": "Honden vandaag",
+      "upcoming": "Komende boekingen",
+      "xl": "Extra grote honden vandaag (max 3)",
+      "month": "Opbrengst deze maand"
+    },
+    "bk": {
+      "title": "Boekingen",
+      "day": "Dag",
+      "show": "Toon",
+      "none": "Geen boekingen die dag.",
+      "complete": "Afgewerkt",
+      "noShow": "Niet verschenen",
+      "cancel": "Annuleren",
+      "on": "bij {groomer} aan {station}"
+    },
+    "tm": {
+      "title": "Team en werkplekken",
+      "groomers": "Trimsters",
+      "stations": "Werkplekken",
+      "addGroomer": "Trimster toevoegen",
+      "addStation": "Werkplek toevoegen",
+      "name": "Naam",
+      "large": "Doet extra grote honden",
+      "big": "Groot bad (voor extra grote honden)",
+      "toggleLarge": "Vaardigheid grote honden omschakelen",
+      "toggleBig": "Groot bad omschakelen",
+      "hide": "Verbergen",
+      "show": "Tonen",
+      "hours": "Werkdagen",
+      "hint": "Gebruik 24-uurstijden zoals 09:00. Laat het begin leeg voor een vrije dag. De pauze is optioneel.",
+      "start": "Van",
+      "end": "Tot",
+      "breakFrom": "Pauze van",
+      "breakTo": "Pauze tot",
+      "timeOff": "Verlof",
+      "from": "Van (datum en uur)",
+      "to": "Tot (datum en uur)",
+      "reason": "Reden (optioneel)",
+      "addOff": "Verlof toevoegen",
+      "remove": "Verwijderen"
+    },
+    "sv": {
+      "title": "Diensten",
+      "nameEn": "Naam (Engels)",
+      "nameNl": "Naam (Nederlands)",
+      "nameFr": "Naam (Frans)",
+      "minutes": "Minuten voor een kleine hond met korte vacht (stappen van 15)",
+      "price": "Prijs voor een kleine hond in euro",
+      "scales": "Tijd en prijs groeien met grootte en vacht",
+      "new": "Dienst toevoegen",
+      "hide": "Verbergen",
+      "show": "Tonen"
+    }
+  },
+  "meta": {
+    "homeTitle": "Borstel & Bad – hondentrimsalon in Gent, boek online",
+    "homeDesc": "Demo-hondentrimsalon: baden, volledige trimbeurten, nagels knippen en meer. Tijd en prijs volgen de grootte en vacht van je hond; kies een uur en boek online.",
+    "servicesTitle": "Diensten en prijzen – Borstel & Bad",
+    "servicesDesc": "Trimdiensten met tijd en prijs per hondengrootte.",
+    "bookTitle": "Een trimbeurt boeken – Borstel & Bad",
+    "bookDesc": "Vertel ons over je hond, kies diensten en een dag en kies dan een vrij uur."
+  },
+  "demoBanner": "Demowebsite – fictieve salon. Boeken is gratis in deze demo en er wordt geen e-mail verstuurd.",
+  "privacy": {
+    "title": "Privacyverklaring (plaatshouder)",
+    "p1": "Dit is een demowebsite. Vervang deze tekst door je echte privacyverklaring voordat je live gaat.",
+    "p2": "Een boeking bewaart je naam, e-mail, optioneel telefoonnummer en de naam, grootte en vacht van je hond zodat we de trimbeurt kunnen voorbereiden en je via je privélink kunt annuleren. Er worden geen cookies voor tracking gebruikt en er worden geen betaalgegevens verzameld.",
+    "p3": "Je bevestigt dat je hond gevaccineerd is; breng het vaccinatieboekje mee."
+  },
+  "size": {
+    "S": "Klein (onder 10 kg)",
+    "M": "Middelgroot (10–25 kg)",
+    "L": "Groot (25–40 kg)",
+    "XL": "Extra groot (boven 40 kg)"
+  },
+  "coat": {
+    "SHORT": "Korte vacht",
+    "LONG": "Lange vacht",
+    "DOUBLE": "Dubbele vacht (dikke ondervacht)"
+  },
+  "home": {
+    "kicker": "Gent · zachte verzorging",
+    "title": "Schone hond, blije hond.",
+    "lead": "Tijd en prijs volgen de grootte en vacht van je hond, dus je ziet het echte totaal voor je boekt. Grote honden krijgen het grote bad en een trimster die van ze houdt.",
+    "cta": "Boek een trimbeurt",
+    "servicesTitle": "Wat we doen",
+    "rulesTitle": "Goed om te weten",
+    "rules": "Elke hond heeft een trimster en een werkplek samen nodig en we maken 15 minuten schoon na elke hond. Nerveuze honden krijgen 30 extra minuten. We trimmen hoogstens drie extra grote honden per dag. Breng het vaccinatieboekje mee."
+  },
+  "sv": {
+    "title": "Diensten en prijzen",
+    "lead": "Prijzen gelden voor een hond met korte vacht; vacht en grootte veranderen de tijd, grootte verandert de prijs.",
+    "size": "Grootte",
+    "time": "Tijd",
+    "price": "Prijs",
+    "fixed": "Hetzelfde voor elke hond",
+    "book": "Boek"
+  },
+  "fmt": {
+    "min": "{n} min",
+    "h": "{h} u {m} min",
+    "hOnly": "{h} u"
+  },
+  "bk": {
+    "title": "Een trimbeurt boeken",
+    "lead": "Boek minstens twee uur vooraf en tot 45 dagen vooruit. Gratis annuleren tot 24 uur vooraf.",
+    "services": "Diensten (max 3)",
+    "size": "Grootte van je hond",
+    "coat": "Vacht",
+    "nervous": "Mijn hond is nerveus (30 extra minuten)",
+    "day": "Dag",
+    "show": "Toon vrije uren",
+    "total": "Totaal: {time} · {price}",
+    "times": "Vrije uren op {day}",
+    "noSlots": "Geen vrije uren die dag voor deze hond. Probeer een andere dag.",
+    "xlFull": "We trimmen hoogstens drie extra grote honden per dag en die dag zit vol.",
+    "pickOne": "Kies één tot drie diensten.",
+    "details": "Over jou en je hond",
+    "petName": "Naam van je hond",
+    "vaccinated": "Mijn hond is gevaccineerd en ik breng het vaccinatieboekje mee",
+    "name": "Jouw naam",
+    "email": "E-mail (voor je privélink)",
+    "phone": "Telefoon (optioneel)",
+    "hp": "Laat dit veld leeg",
+    "submit": "Boeking bevestigen",
+    "submitting": "Boeken…"
+  },
+  "bkerr": {
+    "INVALID": "Controleer de gegevens van je hond, je naam, e-mail en telefoon.",
+    "SPAM": "Dit lijkt spam, dus het werd niet verstuurd.",
+    "VACCINATION": "We trimmen enkel gevaccineerde honden. Bevestig de vaccinatie.",
+    "SLOT_TAKEN": "Sorry, dat uur is net bezet. Kies een ander.",
+    "XL_FULL": "Die dag zit vol voor extra grote honden. Probeer een andere dag.",
+    "CLOSED": "We zijn gesloten die dag.",
+    "OUT_OF_WINDOW": "Je kunt boeken vanaf vandaag tot 45 dagen vooruit.",
+    "TOO_MANY": "Je hebt al drie komende boekingen.",
+    "NOT_FOUND": "Een van die diensten is niet beschikbaar.",
+    "generic": "Er ging iets mis. Probeer opnieuw."
+  },
+  "bm": {
+    "title": "Je boeking",
+    "newNote": "Geboekt! Bewaar deze pagina: de link is privé en zo annuleer je.",
+    "status": {
+      "CONFIRMED": "Bevestigd",
+      "COMPLETED": "Afgewerkt",
+      "CANCELLED": "Geannuleerd",
+      "NO_SHOW": "Niet verschenen"
+    },
+    "when": "Wanneer",
+    "dog": "Hond",
+    "groomer": "Trimster",
+    "services": "Diensten",
+    "duration": "Duurt ongeveer",
+    "total": "Totaal",
+    "cancel": "Deze boeking annuleren",
+    "cancelled": "Boeking geannuleerd.",
+    "late": "Online annuleren sluit 24 uur vooraf. Bel de salon.",
+    "err": {
+      "LATE": "Te laat om online te annuleren. Bel de salon.",
+      "BAD_STATE": "Deze boeking kan niet meer geannuleerd worden.",
+      "NOT_FOUND": "Deze link is niet geldig."
+    }
+  },
+  "day": {
+    "1": "Maandag",
+    "2": "Dinsdag",
+    "3": "Woensdag",
+    "4": "Donderdag",
+    "5": "Vrijdag",
+    "6": "Zaterdag",
+    "7": "Zondag"
+  }
+}

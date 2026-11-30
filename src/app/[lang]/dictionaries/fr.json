@@ -1,0 +1,258 @@
+{
+  "skip": "Aller au contenu",
+  "nav": {
+    "language": "Langue",
+    "admin": "Connexion équipe",
+    "services": "Services",
+    "book": "Réserver",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Notice de confidentialité (espace réservé)",
+    "demo": "Borstel & Bad est une démo de portfolio. Le salon, les prix et les chiens sont fictifs."
+  },
+  "errors": {
+    "notFound": "Page introuvable",
+    "home": "Retour à l'accueil"
+  },
+  "login": {
+    "title": "Connexion équipe",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "invalid": "E-mail ou mot de passe incorrect.",
+    "demoHint": "Comptes démo : owner@petgroom.demo ou staff@petgroom.demo, mot de passe demo1234"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "name": "Votre nom",
+    "email": "E-mail",
+    "topic": "Sujet",
+    "body": "Votre message",
+    "bodyHint": "Au moins 10 caractères.",
+    "hp": "Laissez ce champ vide",
+    "submit": "Envoyer le message",
+    "submitting": "Envoi…",
+    "privacy": "Nous gardons votre nom, e-mail et message uniquement pour vous répondre.",
+    "thanksTitle": "Merci !",
+    "thanks": "Votre message est bien reçu. Nous répondons sous deux jours ouvrables.",
+    "lead": "Des questions sur le poil de votre chien ou un cas particulier ? Écrivez-nous, nous répondons sous un jour."
+  },
+  "conterr": {
+    "INVALID": "Vérifiez le formulaire : un nom, un e-mail valide, un sujet et un message d'au moins 10 caractères.",
+    "SPAM": "Votre message ressemble à du spam et n'a pas été envoyé.",
+    "TOO_MANY": "Trop de messages de cet e-mail aujourd'hui.",
+    "generic": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "messages": "Messages",
+      "activity": "Activité",
+      "signOut": "Se déconnecter",
+      "bookings": "Réservations",
+      "team": "Équipe et postes",
+      "services": "Services"
+    },
+    "forbidden": "Vous n'avez pas accès à cette page.",
+    "done": "Enregistré.",
+    "save": "Enregistrer",
+    "create": "Créer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "open": "Ouvrir",
+    "empty": "Rien ici pour le moment.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Marquer traité",
+      "reopen": "Rouvrir"
+    },
+    "activity": {
+      "title": "Historique d'activité"
+    },
+    "errors": {
+      "INVALID": "Vérifiez la saisie.",
+      "NOT_FOUND": "Cet élément n'existe pas.",
+      "DUPLICATE": "Cela existe déjà.",
+      "SPAM": "Rejeté comme spam.",
+      "TOO_MANY": "Trop de demandes.",
+      "BAD_STATE": "Ce n'est pas possible dans l'état actuel.",
+      "FORBIDDEN": "Vous n'êtes pas autorisé à faire cela.",
+      "TOO_EARLY": "Une réservation ne peut être terminée ou absente qu'après son début.",
+      "HAS_BOOKINGS": "Cela entre en conflit avec des réservations confirmées. Déplacez-les ou annulez-les d'abord."
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "today": "Chiens aujourd'hui",
+      "upcoming": "Réservations à venir",
+      "xl": "Très grands chiens aujourd'hui (3 max)",
+      "month": "Recettes du mois"
+    },
+    "bk": {
+      "title": "Réservations",
+      "day": "Jour",
+      "show": "Afficher",
+      "none": "Aucune réservation ce jour-là.",
+      "complete": "Terminée",
+      "noShow": "Absent",
+      "cancel": "Annuler",
+      "on": "avec {groomer} au poste {station}"
+    },
+    "tm": {
+      "title": "Équipe et postes",
+      "groomers": "Toiletteuses",
+      "stations": "Postes",
+      "addGroomer": "Ajouter une toiletteuse",
+      "addStation": "Ajouter un poste",
+      "name": "Nom",
+      "large": "Fait les très grands chiens",
+      "big": "Grande baignoire (très grands chiens)",
+      "toggleLarge": "Basculer la compétence grands chiens",
+      "toggleBig": "Basculer la grande baignoire",
+      "hide": "Masquer",
+      "show": "Afficher",
+      "hours": "Jours de travail",
+      "hint": "Utilisez l'heure sur 24 h, par ex. 09:00. Laissez le début vide pour un jour de congé. La pause est facultative.",
+      "start": "De",
+      "end": "À",
+      "breakFrom": "Pause de",
+      "breakTo": "Pause à",
+      "timeOff": "Congés",
+      "from": "De (date et heure)",
+      "to": "À (date et heure)",
+      "reason": "Motif (facultatif)",
+      "addOff": "Ajouter un congé",
+      "remove": "Supprimer"
+    },
+    "sv": {
+      "title": "Services",
+      "nameEn": "Nom (anglais)",
+      "nameNl": "Nom (néerlandais)",
+      "nameFr": "Nom (français)",
+      "minutes": "Minutes pour un petit chien à poil court (par 15)",
+      "price": "Prix pour un petit chien en euros",
+      "scales": "Durée et prix croissent avec la taille et le poil",
+      "new": "Ajouter un service",
+      "hide": "Masquer",
+      "show": "Afficher"
+    }
+  },
+  "meta": {
+    "homeTitle": "Borstel & Bad – toilettage canin à Gand, réservez en ligne",
+    "homeDesc": "Salon de toilettage canin démo : bains, toilettages complets, coupe des griffes et plus. Durée et prix suivent la taille et le poil de votre chien ; choisissez une heure et réservez en ligne.",
+    "servicesTitle": "Services et tarifs – Borstel & Bad",
+    "servicesDesc": "Services de toilettage avec durée et prix par taille de chien.",
+    "bookTitle": "Réserver un toilettage – Borstel & Bad",
+    "bookDesc": "Parlez-nous de votre chien, choisissez des services et un jour, puis un créneau libre."
+  },
+  "demoBanner": "Site démo – salon fictif. Les réservations sont gratuites dans cette démo et aucun e-mail n'est envoyé.",
+  "privacy": {
+    "title": "Notice de confidentialité (espace réservé)",
+    "p1": "Ceci est un site démo. Remplacez ce texte par votre vraie notice avant la mise en ligne.",
+    "p2": "Une réservation conserve votre nom, e-mail, téléphone facultatif et le nom, la taille et le poil de votre chien pour préparer le toilettage et vous permettre d'annuler via votre lien privé. Aucun cookie de suivi n'est utilisé et aucune donnée de paiement n'est collectée.",
+    "p3": "Vous confirmez que votre chien est vacciné ; apportez le carnet de vaccination."
+  },
+  "size": {
+    "S": "Petit (moins de 10 kg)",
+    "M": "Moyen (10–25 kg)",
+    "L": "Grand (25–40 kg)",
+    "XL": "Très grand (plus de 40 kg)"
+  },
+  "coat": {
+    "SHORT": "Poil court",
+    "LONG": "Poil long",
+    "DOUBLE": "Double poil (sous-poil épais)"
+  },
+  "home": {
+    "kicker": "Gand · toilettage tout en douceur",
+    "title": "Chien propre, chien heureux.",
+    "lead": "La durée et le prix suivent la taille et le poil de votre chien, vous voyez donc le vrai total avant de réserver. Les grands chiens ont la grande baignoire et une toiletteuse qui les adore.",
+    "cta": "Réserver un toilettage",
+    "servicesTitle": "Ce que nous faisons",
+    "rulesTitle": "Bon à savoir",
+    "rules": "Chaque chien a besoin d'une toiletteuse et d'un poste ensemble, et nous nettoyons 15 minutes après chaque chien. Les chiens nerveux ont 30 minutes de plus. Nous toilettons au plus trois très grands chiens par jour. Apportez le carnet de vaccination."
+  },
+  "sv": {
+    "title": "Services et tarifs",
+    "lead": "Les prix valent pour un chien à poil court ; poil et taille changent la durée, la taille change le prix.",
+    "size": "Taille",
+    "time": "Durée",
+    "price": "Prix",
+    "fixed": "Identique pour chaque chien",
+    "book": "Réserver"
+  },
+  "fmt": {
+    "min": "{n} min",
+    "h": "{h} h {m} min",
+    "hOnly": "{h} h"
+  },
+  "bk": {
+    "title": "Réserver un toilettage",
+    "lead": "Réservez au moins deux heures à l'avance et jusqu'à 45 jours. Annulation gratuite jusqu'à 24 heures avant.",
+    "services": "Services (3 max)",
+    "size": "Taille de votre chien",
+    "coat": "Poil",
+    "nervous": "Mon chien est nerveux (30 minutes de plus)",
+    "day": "Jour",
+    "show": "Voir les créneaux libres",
+    "total": "Total : {time} · {price}",
+    "times": "Créneaux libres le {day}",
+    "noSlots": "Aucun créneau libre ce jour-là pour ce chien. Essayez un autre jour.",
+    "xlFull": "Nous toilettons au plus trois très grands chiens par jour et ce jour est complet.",
+    "pickOne": "Choisissez un à trois services.",
+    "details": "À propos de vous et de votre chien",
+    "petName": "Nom de votre chien",
+    "vaccinated": "Mon chien est vacciné et j'apporterai le carnet de vaccination",
+    "name": "Votre nom",
+    "email": "E-mail (pour votre lien privé)",
+    "phone": "Téléphone (facultatif)",
+    "hp": "Laissez ce champ vide",
+    "submit": "Confirmer la réservation",
+    "submitting": "Réservation…"
+  },
+  "bkerr": {
+    "INVALID": "Vérifiez les informations du chien, votre nom, e-mail et téléphone.",
+    "SPAM": "Cela ressemble à du spam, donc rien n'a été envoyé.",
+    "VACCINATION": "Nous ne toilettons que des chiens vaccinés. Veuillez confirmer la vaccination.",
+    "SLOT_TAKEN": "Désolé, ce créneau vient d'être pris. Choisissez-en un autre.",
+    "XL_FULL": "Ce jour est complet pour les très grands chiens. Essayez un autre jour.",
+    "CLOSED": "Nous sommes fermés ce jour-là.",
+    "OUT_OF_WINDOW": "Vous pouvez réserver à partir d'aujourd'hui jusqu'à 45 jours.",
+    "TOO_MANY": "Vous avez déjà trois réservations à venir.",
+    "NOT_FOUND": "L'un de ces services n'est pas disponible.",
+    "generic": "Une erreur est survenue. Réessayez."
+  },
+  "bm": {
+    "title": "Votre réservation",
+    "newNote": "Réservé ! Gardez cette page : le lien est privé et sert à annuler.",
+    "status": {
+      "CONFIRMED": "Confirmée",
+      "COMPLETED": "Terminée",
+      "CANCELLED": "Annulée",
+      "NO_SHOW": "Absent"
+    },
+    "when": "Quand",
+    "dog": "Chien",
+    "groomer": "Toiletteuse",
+    "services": "Services",
+    "duration": "Dure environ",
+    "total": "Total",
+    "cancel": "Annuler cette réservation",
+    "cancelled": "Réservation annulée.",
+    "late": "L'annulation en ligne ferme 24 heures avant. Appelez le salon.",
+    "err": {
+      "LATE": "Trop tard pour annuler en ligne. Appelez le salon.",
+      "BAD_STATE": "Cette réservation ne peut plus être annulée.",
+      "NOT_FOUND": "Ce lien n'est pas valide."
+    }
+  },
+  "day": {
+    "1": "Lundi",
+    "2": "Mardi",
+    "3": "Mercredi",
+    "4": "Jeudi",
+    "5": "Vendredi",
+    "6": "Samedi",
+    "7": "Dimanche"
+  }
+}

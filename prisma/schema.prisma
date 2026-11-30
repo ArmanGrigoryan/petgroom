@@ -1,0 +1,175 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---- Shell models (keep): users, contact messages, activity log. Add the domain models below and extend Role if needed. ----
+enum Role {
+  OWNER
+  STAFF
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  role         Role     @default(STAFF)
+  createdAt    DateTime @default(now())
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  messageNo Int      @unique @default(autoincrement())
+  name      String
+  email     String
+  topic     String
+  body      String
+  handled   Boolean  @default(false)
+  locale    String   @default("en")
+  createdAt DateTime @default(now())
+}
+
+model ActivityLog {
+  id        String   @id @default(cuid())
+  actor     String
+  action    String
+  entity    String
+  entityId  String?
+  detail    String?
+  createdAt DateTime @default(now())
+}
+
+// ---- Domain: pet grooming (a groomer AND a station are needed together; time depends on size and coat; a cleaning buffer follows each dog) ----
+enum SizeClass {
+  S
+  M
+  L
+  XL
+}
+
+enum CoatType {
+  SHORT
+  LONG
+  DOUBLE
+}
+
+enum BookingStatus {
+  CONFIRMED
+  COMPLETED
+  CANCELLED
+  NO_SHOW
+}
+
+model Service {
+  id          String            @id @default(cuid())
+  slug        String            @unique
+  nameEn      String
+  nameNl      String
+  nameFr      String
+  baseMinutes Int
+  baseCents   Int
+  scales      Boolean           @default(true)
+  active      Boolean           @default(true)
+  position    Int               @default(0)
+  items       BookingService[]
+}
+
+model Groomer {
+  id       String    @id @default(cuid())
+  slug     String    @unique
+  name     String
+  large    Boolean   @default(false)
+  active   Boolean   @default(true)
+  days     WorkDay[]
+  timeOff  TimeOff[]
+  bookings Booking[]
+}
+
+model Station {
+  id       String    @id @default(cuid())
+  slug     String    @unique
+  name     String
+  big      Boolean   @default(false)
+  active   Boolean   @default(true)
+  bookings Booking[]
+}
+
+// weekday 1 = Monday ... 7 = Sunday; times are minutes from midnight, Brussels time.
+model WorkDay {
+  id         String  @id @default(cuid())
+  groomerId  String
+  groomer    Groomer @relation(fields: [groomerId], references: [id], onDelete: Cascade)
+  weekday    Int
+  startMin   Int
+  endMin     Int
+  breakStart Int?
+  breakEnd   Int?
+
+  @@unique([groomerId, weekday])
+}
+
+model TimeOff {
+  id        String   @id @default(cuid())
+  groomerId String
+  groomer   Groomer  @relation(fields: [groomerId], references: [id], onDelete: Cascade)
+  startsAt  DateTime
+  endsAt    DateTime
+  reason    String?
+
+  @@index([groomerId, startsAt])
+}
+
+model Customer {
+  id        String    @id @default(cuid())
+  email     String    @unique
+  name      String
+  phone     String?
+  createdAt DateTime  @default(now())
+  bookings  Booking[]
+}
+
+model Booking {
+  id           String           @id @default(cuid())
+  token        String           @unique
+  groomerId    String
+  groomer      Groomer          @relation(fields: [groomerId], references: [id])
+  stationId    String
+  station      Station          @relation(fields: [stationId], references: [id])
+  customerId   String
+  customer     Customer         @relation(fields: [customerId], references: [id])
+  petName      String
+  size         SizeClass
+  coat         CoatType
+  nervous      Boolean          @default(false)
+  startsAt     DateTime
+  endsAt       DateTime
+  blockedUntil DateTime
+  totalMinutes Int
+  totalCents   Int
+  status       BookingStatus    @default(CONFIRMED)
+  createdAt    DateTime         @default(now())
+  cancelledAt  DateTime?
+  services     BookingService[]
+
+  @@index([groomerId, startsAt])
+  @@index([stationId, startsAt])
+  @@index([customerId, status])
+  @@index([startsAt])
+}
+
+model BookingService {
+  id        String  @id @default(cuid())
+  bookingId String
+  booking   Booking @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+  serviceId String
+  service   Service @relation(fields: [serviceId], references: [id])
+  minutes   Int
+  cents     Int
+
+  @@unique([bookingId, serviceId])
+}
